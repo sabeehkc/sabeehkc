@@ -100,6 +100,6 @@
 </p>
 
 
-<p dir="auto"><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sabeehkc&show_icons=true&locale=en&layout=compact" alt="sabeehkc" /></p>
+<!-- <p dir="auto"><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sabeehkc&show_icons=true&locale=en&layout=compact" alt="sabeehkc" /></p>
 
-<p dir="auto">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sabeehkc&show_icons=true&locale=en" alt="sabeehkc" /></p>
+<p dir="auto">&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sabeehkc&show_icons=true&locale=en" alt="sabeehkc" /></p> -->
